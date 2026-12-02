@@ -1,15 +1,1 @@
-@font-face{font-family:cmbx9;src:url('../fonts/tikz/cmbx9.ttf') format('truetype')}
-@font-face{font-family:cmmi10;src:url('../fonts/tikz/cmmi10.ttf') format('truetype')}
-@font-face{font-family:cmmi6;src:url('../fonts/tikz/cmmi6.ttf') format('truetype')}
-@font-face{font-family:cmmi7;src:url('../fonts/tikz/cmmi7.ttf') format('truetype')}
-@font-face{font-family:cmmi9;src:url('../fonts/tikz/cmmi9.ttf') format('truetype')}
-@font-face{font-family:cmr10;src:url('../fonts/tikz/cmr10.ttf') format('truetype')}
-@font-face{font-family:cmr5;src:url('../fonts/tikz/cmr5.ttf') format('truetype')}
-@font-face{font-family:cmr6;src:url('../fonts/tikz/cmr6.ttf') format('truetype')}
-@font-face{font-family:cmr7;src:url('../fonts/tikz/cmr7.ttf') format('truetype')}
-@font-face{font-family:cmr8;src:url('../fonts/tikz/cmr8.ttf') format('truetype')}
-@font-face{font-family:cmr9;src:url('../fonts/tikz/cmr9.ttf') format('truetype')}
-@font-face{font-family:cmsy10;src:url('../fonts/tikz/cmsy10.ttf') format('truetype')}
-@font-face{font-family:cmsy6;src:url('../fonts/tikz/cmsy6.ttf') format('truetype')}
-@font-face{font-family:cmsy7;src:url('../fonts/tikz/cmsy7.ttf') format('truetype')}
-@font-face{font-family:cmsy9;src:url('../fonts/tikz/cmsy9.ttf') format('truetype')}
+@import url(https://tikzjax.com/v1/fonts.css);
