@@ -1,4 +1,83 @@
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Asurbanipal]]></title><description><![CDATA[Obsidian digital garden]]></description><link>http://github.com/dylang/node-rss</link><image><url>site-lib/media/favicon.png</url><title>Asurbanipal</title><link/></image><generator>Webpage HTML Export plugin for Obsidian</generator><lastBuildDate>Wed, 02 Dec 2026 20:23:54 GMT</lastBuildDate><atom:link href="site-lib/rss.xml" rel="self" type="application/rss+xml"/><pubDate>Wed, 02 Dec 2026 20:23:28 GMT</pubDate><ttl>60</ttl><dc:creator/><item><title><![CDATA[Preferencias y Utilidad]]></title><description><![CDATA[Hay dos enfoques en el estudio de preferencias
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Asurbanipal]]></title><description><![CDATA[Obsidian digital garden]]></description><link>http://github.com/dylang/node-rss</link><image><url>site-lib/media/favicon.png</url><title>Asurbanipal</title><link/></image><generator>Webpage HTML Export plugin for Obsidian</generator><lastBuildDate>Thu, 03 Dec 2026 00:47:50 GMT</lastBuildDate><atom:link href="site-lib/rss.xml" rel="self" type="application/rss+xml"/><pubDate>Thu, 03 Dec 2026 00:47:47 GMT</pubDate><ttl>60</ttl><dc:creator/><item><title><![CDATA[Modelos de Economía Abierta]]></title><description><![CDATA[Vamos a utilizar el modelo de <a class="internal-link" href="economías-con-sector-público-y-política-fiscal.html" data-href="Economías con Sector Público y Política Fiscal" target="_self" rel="noopener nofollow">Economías con Sector Público y Política Fiscal</a> y abrirlo al comercio exteriorLa RP del sector privado en el período está dada porDonde son las transferencias netas del exterior (por ejemplo: remesas). Muchas veces se usa el término de las transferencias para que la restricción se cumpla cuando vamos a los datos.Además, el sector privado puede ahorrar mediante dos instrumentos es la tenencia de bonos domésticos del gobierno por parte del sector privado (e.g. si &gt;0 el sector privado le prestó al gobierno) es la tenencia de bonos del resto de los intermediarios financieros (por parte del sector privado)
+La RP del sector público en el período es:Análogamente es la tenencia de bonos privados domésticos por parte del gobierno (e.g. si &gt;0 el gobierno le prestó al sector privado) es la tenencia de bonos del resto de los intermediarios financieros por parte del gobierno
+Es claro que se tiene que cumplir que:Esta es como nuestra condición de vaciamiento del mercado de bonos, pero como ahora hay un sector externo vemos que:Consolidando (1) y (2) obtenemos:Luego, por como definimos la tenencia de bonos domésticos:Reescribiendo la RPIObtenemos la RPI consolidada Las Cuentas Internacionales de una economía abierta resume las relaciones económicas entre los residentes y los no-residentes de un paísLa Balanza de Pagos muestra como evolucionó la posición de inversión internacional (acá, asociado a )
+Cuenta corriente: junta balanza comercial, rentas y transferencias
+Cuenta Capital: Condonaciones de deuda, donaciones de capital, licencias
+Cuenta financiera: compra y venta de activos financieros
+Reescribiendo (3)El lado derecho se conoce como la cuenta corrienteNos muestra el ahorro/desahorro de una economía (puede mostrarse que )Del lado izquierdo tenemos las cuentas capital y financierra
+Si . Nos dice que hoy estoy prestando menos plata que ayer es decir, hoy me están prestando relativamente más plata que ayer, esto se conoce como una entrada de capitales
+Si . Nos dice que hoy estoy prestando relativamente más plata que ayer. Esto es una salida de capitales
+La Cuenta Capital muestra (a) las transferencias de capital entre residentes y no residentes y, (b) la adquisición y eliminación de activos no producidos no financieros entre residentes y no residentesLa Cuenta Financiera incluye transacciones entre residentes y no residentes de activos y pasivos financieros (por ej. instrumentos de deuda)Por lo tantoA esto se lo conoce como la identidad de balanza de pagosAhora estudiaremos un modelo de equilibrio general para una economía pequeña y abierta. Esto quiere decir que las decisiones de los agentes no afectan ningún precio internacionalEn una economía cerrada teníamos que:
+Ingreso agregado = Gasto agregado
+Pero ahora, en una economía abierta
+El ingreso y el gasto pueden ser distintos
+es posible ahorrar o endeudarse en el mercado internacional de capitales
+El mercado de crédito internacional se puede usar como una nueva herramienta para suavizar consumo o aprovechar posibilidades de inversión que de otro modo serían demasiado costosas
+Supongamos que las transferencias corrientes netas son cero, i.e. . Sea la tasa de interés doméstica, y sea la tasa de interés internacional. Por no-arbitraje, en equilibrio debe ser cierto queAntes: Un equilibrio competitivo es: tales que:
+Dada , los agentes maximizan utilidad sujeto a la RPI
+Los mercados se vacían
+Del primer punto encontrábamos las demandas de consumo, las demandas de inversión y las ofertas de trabajo como funciones de la tasa de interés domésticaAhora: Pensamos en el equilibrio adentro del paísPero no puedo usar para ajustar la igualdad entre demanda y ofertaLa absorción doméstica es igual que en la economía cerrada:Con las mismas fuerzas económicas que en la economía cerrada
+La demanda de consumo depende negativamente de la tasa de interés
+La demanda de inversión depende negativamente de la tasa de interés
+El gobierno elige su gasto independientemente de la tasa de interés
+Por lo tanto la absorción es una función decreciente de la tasa de interésSupongamos un equilibrio inicial tal que a la tasa de interés internacional Ytrtr¤tYst(rt)ABt(rt)Yetrtr¤tGtIdt(rt)Cdt(rt)Idt(rt)Cdt(rt)IetCetGetPor lo tanto la balanza comercial es cero:Vamos a asumir también que no tenemos activos externos inicialmenteLa absorción doméstica se vuelve Ytrtr¤tYst(rt)Cdt(rt)Yet=CetEstudiaremos el impacto de:
+Un incremento temporario de la productividad
+Un incremento permanente de la productividad
+Un incremento esperado de la productividad Efecto impacto: implica que, dado el trabajo original sube la producción original por la mayor productividad ER Positivo: Aumento en ambos periodos de los bienes normales . Sin embargo la caída de es menor al efecto directo de la mayor productividad ES Intratemporal en t=1: sube el costo de oportunidad de consumir ocio en el primer período (esto lo veíamos con la ecuación )
+ES Intratemporal en t=2: no hay
+ES Intertemporal del consumo: no hay (esto lo veíamos con la ecuación de Euler)
+ES Intertemporal del trabajo: El ocio hoy se hace relativamente más caro que el ocio futuro: y . El aumento del trabajo presente implica una suba del producto En total:
+La curva de oferta agregada se desplaza hacia la derecha
+La curva de absorción se desplaza hacia la derecha, pero menos que la oferta
+Y1r1r¤1Cd1(r1)bCd1(r1)Ys1(r1)bYs1(r1)Equilibrioeneconom¶³acerradaYe1=Ce1(TBe1=0)bCe1bYe1dTBe1&gt;0
+Efecto Impacto: y implica que, dados y , sube la producción en ambos períodos por la mayor productividad, y también ER Positivo: y . Sin embargo, las caídas de e son menores al efecto directo de la productividad
+ES Intratemporal: La suba de la productividad de hace que el ocio se haga relativamente más caro que el consumo en ambos períodos, por lo que aumenta el trabajo y aumenta el consumo: en ES Intertemporal del trabajo: No hay porque no cambia
+En total:
+La curva de oferta se desplaza hacia la derecha
+La curva de consumo se desplaza hacia la derecha
+Como el incremento de la productividad es permanente Y1r1r¤1Cd1(r1)bCd1(r1)Ys1(r1)bYs1(r1)Ye1=Ce1(TBe1=0)bCe1=bYe1(dTBe1=0)
+Efecto Impacto: implica que, dado el trabajo original , sube la producción futura ER Positivo: sube el consumo de bienes y el ocio: ES Intratemporal en t=1: no hay
+ES Intertemporal del trabajo: baja , aumenta el costo de oportunidad de consumir ocio futuro. Por lo tanto En total:
+La curva de oferta de bienes se desplaza hacia la izquierda
+La curva de consumo se desplaza hacia la derecha
+Y1r1r¤1Cd1(r1)bCd1(r1)bYs1(r1)Ys1(r1)bYe1Ye1=Ce1(TBe1=0)bCe1dTBe1&lt;0Ahora agregamos capital al modelo. La función de producción es entonces:La absorción doméstica es la suma de las demandas de bienes de consumo e inversiónRecordemos la ecuación de acumulación del capitalUsando la demanda condicional de nos va a permitir escribir una demanda condicional de la inversiónPara simplificar, asumimos que cambios en no afectan a la demanda de inversión (o no son significativos)
+Efecto Impacto: dados y tenemos que ER Positivo: . Sin embargo, la caída de es menos al efecto directo de la mayor productividad
+ES Intratemporal en t=1: el ocio se hace más caro relativo al consumo ES Intratemporal en t=2: no hay
+ES Intertemporal del trabajo: , por lo que el ocio presente se hace relativamente más caro que el ocio futuro: . Esto implica Demanda de Inversión: Como no cambia. La curva de demanda de inversión no cambia
+En total
+La curva se desplaza hacia la derecha
+La curva se desplaza hacia la derecha
+La curva no se modifica
+Por lo tanto, la curva se desplaza hacia la derecha
+Como la suba de es temporaria, la demanda de consumo se desplaza menos que la oferta de bienes Por lo tanto, la curva de absorción se desplaza hacia la derecha menos que la curva de oferta agregada
+Y1r1r¤1AB1dAB1Ys1bYs1Ye1dABe1bYe1dTBe1&gt;0I1;C1r1Id1Cd1bCd1Ie1Ce1bCe1Efecto Impacto: y implica que, dados , sube la producción en ambos períodos por la mayor productividad, y también ER Positivo: y . Sin embargo, las caídas de e son menores al efecto directo de la productividad
+ES Intratemporal: La suba de la productividad de hace que el ocio se haga relativamente más caro que el consumo en ambos períodos, por lo que aumenta el trabajo y aumenta el consumo: en ES Intertemporal del trabajo: No hay porque no cambia
+Demanda de inversión: Aumenta la productividad marginal del capital en el segundo período En total:
+La curva de oferta se desplaza hacia la derecha
+La curva de consumo se desplaza hacia la derecha
+La curva de inversión se desplaza hacia la derecha
+Por lo tanto, la curva de absorción doméstica se desplaza hacia la derecha
+Como el incremento de la productividad es permanente Por lo tanto, la curva de absorción se desplaza más que la curva de oferta
+Y1r1r¤1AB1dAB1Ys1bYs1Ye1bYe1dABe1dTBe1&lt;0I1;C1r1Id1bId1Cd1bCd1Ie1bIe1Ce1bCe1
+Efecto Impacto: implica que, dados y , sube la producción futura ER Positivo: sube el consumo de bienes y el ocio: ES Intratemporal en t=1: no hay pues no cambia
+ES Intertemporal del trabajo: baja , aumenta el costo de oportunidad de consumir ocio futuro. Por lo tanto y Demanda de inversión: la suba de aumenta la productividad marginal del capital futuro: En total:
+La curva de oferta de bienes se desplaza hacia la izquierda
+La curva de consumo se desplaza hacia la derecha
+La curva de inversión se desplaza hacia la derecha
+Por lo tanto la curva de absorción se desplaza hacia la derecha
+Y1r1r¤1AB1dAB1bYs1Ys1bYe1Ye1dABe1dTBe1&lt;0I1;C1r1Id1bId1Cd1bCd1Ie1bIe1Ce1bCe1Tenemos un déficit de cuenta corriente
+En nuestra economía sin capital Shock transitorio de productividad Shock permanente de productividad Shock esperado de productividad En la economía con capital Shock transitorio de productividad Shock permanente de productividad Shock esperado de productividad Ytrtr¤tYst(rt)ABt(rt)Yetrtr¤tGtIdt(rt)Cdt(rt)Idt(rt)Cdt(rt)IetCetGetAsumiremos que:
+Los impuestos que recauda el gobierno son de suma fija
+La balanza comercial inicialmente es cero
+Supongamos que el gobierno reduce los impuestos hoy , sin cambiar el gasto público. Como y no cambian, la RPIImplica que la caída de impuestos hoy requiere de un incremento de los impuestos futuros Usando la RP Flujo del primer períodoLa caída de impuestos presentes implica una disminución de los activos públicos La caída de sin cambio en el gasto público no genera ningún efecto riqueza en el sector privado ya que los agentes solo les importa el valor presente descontado de todos los impuestos. Tampoco hay efecto sustitución porque no se modificó ningún precio relativo, así que las curvas de absorción y oferta agregada no cambian. Esto implica que la balanza comercial tampoco cambia.El único efecto que tiene la disminución de los impuestos es en la composición del ahorro nacional. Como el ahorro nacional no cambia (porque no cambian las cantidades agregadas), entonces:Pero como , entonces el ahorro privado debe aumentar .No lo demostraremos pero los shocks de gasto público generan los siguientes resultados
+Shock transitorio de gasto: tal que Shock permanente de gasto tal que Shock esperado de gasto tal que La estructura general se mantiene
+impacto
+Efecto riqueza
+Efecto sustitución
+demanda de inversión
+cambio en la absorción
+cambio en la absorción respecto a la oferta
+Y1r1r¤1AB1Ys1dAB1bYs1Ye1bYe1dABe1ABcTBe1&lt;0C1;I1r1r¤1Id1¼bId1bCd1Cd1G1bG1Ie1bCe1Ce1Y1r1r¤1AB1(r1)Ys1dAB1(r1)bYs1Ye1bYe1=dABe1dTBe1=0C1;I1r1r¤1Id1¼bId1bCd1Cd1G1bG1Ie1bCe1Ce1Y1r1r¤1Ys1bYs1ABd1dAB1dABe1Ye1bYe1dTBe1&gt;0C1;I1r1r¤1Id1bCd1Cd1G1Ie1bCe1Ce1]]></description><link>modelos-de-economía-abierta.html</link><guid isPermaLink="false">Modelos de Economía Abierta.md</guid><pubDate>Thu, 03 Dec 2026 00:45:24 GMT</pubDate></item><item><title><![CDATA[Preferencias y Utilidad]]></title><description><![CDATA[Hay dos enfoques en el estudio de preferencias
 Enfoque clásico: se consideran unas preferencias determinadas características (axiomas) y luego se analizan las consecuencias sobre la elección del consumidor Este es el enfoque que estudiaremos en el curso Enfoque alternativo: considera como dadas las elecciones del consumidor (asumiendo un mínimo de coherencia) y busca el sistema de preferencias que las originó
 Vamos a definir las preferencias de los individuosImplica que es preferida a Recordemos que el consumidor elige la mejor opción dentro de aquellas que puede comprar (axioma). Las decisiones del consumidor no dependen sólo de su restricción presupuestaria sino también de sus gustos. Un consumidor que tiene que elegir entre canastas o podría decir
 Prefiere a Prefiere a : e le dan lo mismo
